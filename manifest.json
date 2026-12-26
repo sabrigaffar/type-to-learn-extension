@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Type to Learn — Instant Translator",
+  "version": "1.5.4",
+  "author": "Eng / sabri Ga3far",
+  "description": "تعلّم اللغات أثناء الكتابة: ترجمة فورية كلمة بكلمة، ترجمة أي كلمة بالوقوف بالماوس، نطق صوتي طبيعي، وتراجع ذكي. تطوير: Eng / sabri Ga3far",
+  "permissions": ["storage", "activeTab", "tts", "offscreen"],
+  "host_permissions": [
+    "https://translate.googleapis.com/*",
+    "https://api.mymemory.translated.net/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
