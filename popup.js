@@ -276,3 +276,22 @@ chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
     toggleBtn.disabled = true;
   }
 });
+
+
+// Direct Support (InstaPay 1-click copy)
+const supportBtn = document.getElementById("supportBtn");
+if (supportBtn) {
+  const INSTAPAY_IPA = "sabrigaafar@instapay";
+  supportBtn.addEventListener("click", () => {
+    navigator.clipboard.writeText(INSTAPAY_IPA).then(() => {
+      supportBtn.classList.add("copied");
+      supportBtn.textContent = "✓ تم نسخ sabrigaafar@instapay";
+      setTimeout(() => {
+        supportBtn.classList.remove("copied");
+        supportBtn.textContent = "☕ ادعم المطور (InstaPay)";
+      }, 2200);
+    }).catch(() => {
+      supportBtn.textContent = INSTAPAY_IPA;
+    });
+  });
+}

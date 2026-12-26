@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Type to Learn — Instant Translator",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "author": "Eng / sabri Ga3far",
   "description": "تعلّم اللغات أثناء الكتابة: ترجمة فورية كلمة بكلمة، ترجمة أي كلمة بالوقوف بالماوس، نطق صوتي طبيعي، وتراجع ذكي. تطوير: Eng / sabri Ga3far",
   "permissions": ["storage", "activeTab", "tts", "offscreen"],

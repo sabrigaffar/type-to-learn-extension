@@ -3,7 +3,7 @@
 **Learn languages actively while typing!** Type in your native language inside any chat, search bar, or text box, press **Space**, and watch your words instantly translate into your target language — with hover lookup, natural audio pronunciation, automatic paste translation, and offline caching.
 
 > **Developed by:** `Eng / sabri Ga3far`  
-> **Version:** `1.5.4`  
+> **Version:** `1.5.5`  
 > **License:** `GNU GPL-3.0`
 
 ---
@@ -41,6 +41,14 @@
 
 ---
 
+## ☕ Support the Developer
+
+If you find **Type to Learn** helpful in your daily learning, you can support its continued development directly via **InstaPay (Egypt)**:
+
+- **InstaPay Address:** `sabrigaafar@instapay`
+
+---
+
 <div dir="rtl">
 
 # إضافة التعلّم أثناء الكتابة — الترجمة الفورية (Type to Learn)
@@ -48,7 +56,7 @@
 **حوّل كتابتك ومحادثاتك اليومية إلى مساحة لتعلّم اللغات!** اكتب بلغتك الأم (مثل العربية) داخل أي شات أو مربع نص واضغط **مسافة (Space)** لتُترجم الكلمة فوراً إلى اللغة التي تتعلمها (مثل الإنجليزية)، مع إظهار المعنى عند تمرير الماوس، والنطق الصوتي الطبيعي، والترجمة التلقائية عند اللصق.
 
 > **تطوير:** `Eng / sabri Ga3far`  
-> **الإصدار:** `1.5.4`  
+> **الإصدار:** `1.5.5`  
 > **الرخصة:** `GNU GPL-3.0` (مفتوح المصدر)
 
 ### ✨ أبرز المميزات
@@ -67,5 +75,9 @@
 3. فعّل خيار **وضع مطور البرامج (Developer mode)** من أعلى اليمين.
 4. اضغط **تحميل إضافة غير مضغوطة (Load unpacked)** واختر المجلد الذي فككت الضغط فيه.
 5. افتح أي موقع شات، واضغط على أيقونة الإضافة لتفعيلها، وابدأ التعلّم فوراً!
+
+### ☕ ادعم المطور
+إذا ساعدتك الإضافة في تعلّم الإنجليزية وتطوير مستواك، يمكنك دعم استمرار تطويرها وتحديثها عبر **إنستاباي (InstaPay)**:
+- **عنوان الدفع:** `sabrigaafar@instapay`
 
 </div>
